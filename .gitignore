@@ -1,0 +1,7 @@
+# Ignore OS generated files
+Thumbs.db
+.DS_Store
+
+# Potential sensitive config
+config.php
+db_config.php
